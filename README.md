@@ -223,17 +223,9 @@
 
         .pain-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
 
-        /* 湖水綠流動線動畫 */
         .pain-card::before {
-            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px;
-            background: linear-gradient(90deg, transparent, var(--teal), var(--teal-dark), transparent);
-            border-radius: 12px 12px 0 0;
-            animation: flowTealLine 3s linear infinite;
-        }
-
-        @keyframes flowTealLine {
-            0% { transform: translateX(-100%); }
-            100% { transform: translateX(100%); }
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--teal), var(--teal-dark)); border-radius: 12px 12px 0 0;
         }
 
         .pain-num {
@@ -646,4 +638,3 @@
 
 </body>
 </html>
-```
